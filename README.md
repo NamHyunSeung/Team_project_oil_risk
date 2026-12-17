@@ -69,8 +69,8 @@ streamlit run dashboard_v2.py
 
 ```env
 EIA_API_KEY=your_key
-FRED_API_KEY=0a1d6c8b56c44eff8716c204f0aa49bf
-GUARDIAN_API_KEY=3a287cda-6e49-49f0-8998-3092657e209e
+FRED_API_KEY=your_fred_api_key
+GUARDIAN_API_KEY=your_guardian_api_key
 NEWSAPI_KEY=your_key
 SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
